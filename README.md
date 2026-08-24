@@ -195,7 +195,7 @@ Mein Ziel ist es, nicht nur einzelne Technologien zu beherrschen, sondern immer 
 
 Mein Ziel
 
-Mein nächster großer Schritt ist eine Ausbildung zum Fachinformatiker für Anwendungsentwicklung.
+Mein nächster großer Schritt ist eine Ausbildung zum Fachinformatiker.
 
 Ich möchte meine bisherigen Kenntnisse in einem professionellen Umfeld weiterentwickeln, von erfahrenen Entwicklern lernen und gleichzeitig meine praktische Erfahrung aus eigenen Projekten einbringen.
 
