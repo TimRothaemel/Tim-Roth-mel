@@ -10,7 +10,7 @@
   <a href="https://timrothaemel.netlify.app">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
-  <a href="https://www.linkedin.com/in/tim-rothämel">
+  <a href="www.linkedin.com/in/timrothämel">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://github.com/TimRothaemel">
@@ -28,7 +28,7 @@ Mein Wissen eigne ich mir zu einem großen Teil selbst an – durch eigene Proje
 
 Dabei interessiert mich nicht nur das Programmieren selbst. Ich möchte verstehen, wie aus einer Idee ein funktionierendes Produkt entsteht – von der Planung und dem Design über die Entwicklung bis hin zu Datenbanken, Benutzerverwaltung und der tatsächlichen Nutzung durch Menschen.
 
-Aktuell entwickle ich eigene Projekte wie Notely und TuningHub und bereite mich auf meinen weiteren Weg als Fachinformatiker für Anwendungsentwicklung vor.
+Aktuell entwickle ich eigene Projekte wie Notely und TuningHub und bereite mich auf meinen weiteren Weg als Fachinformatiker.
 
 ⸻
 
@@ -216,7 +216,7 @@ Links
   <a href="https://timrothaemel.netlify.app">
     <img src="https://img.shields.io/badge/Portfolio-timrothaemel.netlify.app-111111?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio">
   </a>
-  <a href="https://www.linkedin.com/in/tim-rothämel">
+  <a href="https://www.linkedin.com/in/timrothämel">
     <img src="https://img.shields.io/badge/LinkedIn-Tim%20Rothämel-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
   <a href="https://github.com/TimRothaemel">
