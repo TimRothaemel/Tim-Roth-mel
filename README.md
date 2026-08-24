@@ -1,5 +1,3 @@
-Klar. Ich würde die Emojis komplett entfernen, damit das README seriöser und professioneller für Bewerbungen wirkt. Die Badges für die Technologien würde ich behalten, da sie optisch gut funktionieren.
-
 <!-- ==================== HEADER ==================== -->
 <p align="center">
   <img src="./assets/banner.png" alt="Tim Rothämel – Angehender Softwareentwickler | Web & KI" width="100%">
